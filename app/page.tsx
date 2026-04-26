@@ -403,8 +403,8 @@ export default function Home() {
         />
       </div>
       <div className="container mx-auto h-screen relative">
-        <div className="grid grid-cols-12 ">
-          <div className="col-span-6 relative">
+        <div className="grid grid-cols-1 md:grid-cols-12">
+          <div className="hidden md:block md:col-span-6 relative">
             <Lanyard position={[0, 0, 12]} gravity={[0, -40, 0]} />
             <CircularText
               text=" INOMNIAPARATUS"
@@ -413,9 +413,9 @@ export default function Home() {
               className="absolute top-60 right-28"
             />
           </div>
-          <div className="col-span-6">
-            <div className="flex items-center h-full">
-              <div className="flex flex-col gap-6">
+          <div className="col-span-1 md:col-span-6">
+            <div className="flex items-center justify-center md:justify-start h-screen md:h-full px-6 md:px-0">
+              <div className="flex flex-col gap-4 md:gap-6 w-full">
                 <AnimatedContent
                   distance={150}
                   direction="horizontal"
@@ -445,7 +445,7 @@ export default function Home() {
                 <div className="flex flex-col items-start gap-1 mb-6">
                   <SplitText
                     text="I'm YUS YUNUS RAMBE"
-                    className="text-5xl md:text-6xl font-bold text-start text-white tracking-tight"
+                    className="text-3xl sm:text-4xl md:text-6xl font-bold text-start text-white tracking-tight"
                     delay={50}
                     animationFrom={{ opacity: 0, transform: 'translate3d(0,50px,0)' }}
                     animationTo={{ opacity: 1, transform: 'translate3d(0,0,0)' }}
@@ -454,7 +454,7 @@ export default function Home() {
                   />
                   <SplitText
                     text="Full Stack Developer"
-                    className="text-5xl md:text-6xl font-bold text-start text-[#C6F10E] tracking-tight"
+                    className="text-3xl sm:text-4xl md:text-6xl font-bold text-start text-[#C6F10E] tracking-tight"
                     delay={75}
                     animationFrom={{ opacity: 0, transform: 'translate3d(0,50px,0)' }}
                     animationTo={{ opacity: 1, transform: 'translate3d(0,0,0)' }}
@@ -491,7 +491,7 @@ export default function Home() {
         </div>
 
         {/* Social Media Icons - Bottom Right Corner */}
-        <div className="absolute bottom-8 right-8 z-10 flex items-center gap-3">
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 md:left-auto md:translate-x-0 md:right-8 z-10 flex items-center gap-3">
           {/* LinkedIn */}
           <a
             href="https://linkedin.com/in/yunusrambe"
@@ -533,7 +533,7 @@ export default function Home() {
 
           {/* Email */}
           <a
-            href="2317020038@uinib.ac.id"
+            href="mailto:2317020038@uinib.ac.id"
             title="Email"
             className="group flex items-center justify-center w-10 h-10 rounded-full border border-gray-600/40 bg-[#19222D]/80 backdrop-blur-sm hover:border-[#C6F10E]/60 hover:bg-[#C6F10E]/15 hover:scale-110 transition-all duration-300"
           >
